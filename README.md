@@ -134,3 +134,21 @@ Visual Studio Code and the Code0 extension were used during development for code
 ## Author
 
 Developed as a full-stack MERN application project.
+
+## Application Screenshots
+
+### 1. TaskFlow Dashboard
+
+![TaskFlow Dashboard](screenshots/dashboard.png)
+
+### 2. Add New Task
+
+![Add Task](screenshots/Add_task.png)
+
+### 3. Update Tasks
+
+![Search and Filter](Status_updation.png)
+
+### 4. Edit Task
+
+![Edit Task](screenshots/Modify_task.png)
